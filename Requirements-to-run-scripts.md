@@ -1,4 +1,5 @@
 * samtools
+* bwa
 * gatk (version < )
 * bedtools
 * picard?
