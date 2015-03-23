@@ -1,4 +1,4 @@
-* [samtools](http://samtools.sourceforge.net/)
+* [samtools](http://samtools.sourceforge.net/) (bcftools/vcfutils.pl)
 * [bwa](http://bio-bwa.sourceforge.net/)
 * [gatk](https://www.broadinstitute.org/gatk/) (version < )
 * [bedtools](https://github.com/arq5x/bedtools2)
