@@ -1,10 +1,10 @@
-* samtools
-* bwa
-* gatk (version < )
-* bedtools
-* picard?
+* [samtools](http://samtools.sourceforge.net/)
+* [bwa](http://bio-bwa.sourceforge.net/)
+* [gatk](https://www.broadinstitute.org/gatk/) (version < )
+* [bedtools](https://github.com/arq5x/bedtools2)
+* [picard](http://broadinstitute.github.io/picard/)
+* [R](http://www.r-project.org/)
+	* library(Biostrings)
 * python
 	* import re
 	* import argparse
-* R
-	* library(Biotrings)
