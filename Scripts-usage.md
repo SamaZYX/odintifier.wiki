@@ -11,6 +11,7 @@ The main difference between these two scripts is that **phase\_samtools\_gatk.sh
 
 Depending on your organellar genome, the abundance of paralogs sequences and the divergence between those paralogs you might want to try either **phase\_gatk.sh** or **phase\_samtools\_gatk.sh** .
 
+---
 ####Creating phased consensus with GATK
 The script requires some input files:
 ```
@@ -24,7 +25,16 @@ To run it:
 ```
 ./phase_gatk.sh -r ref.fasta -b realigned.sort.bam -v vcf_file.vcf -c ref_2.fasta -o phase_gatk
 ```
+#####Output files from phase_gatk.sh
 
+* **vcf.phase.vcf***  
+  * [Phased vcf file]
+* **outbase.phase_gatk.fasta**  
+  * [Correct phased consensus sequence]
+* **outbase.phase_gatk.NOT.fasta**  
+  * [Chimeric phased consensus sequence (with numts/nupts)]
+  
+---
 ####Creating phased consensus with samtools and GATK
 The script requires some input files:
 ```
@@ -37,3 +47,19 @@ To run it:
 ```
 ./phase_samtools_gatk.sh -r ref.fasta -b realigned.sort.bam -c ref_2.fasta -o phase_samtools
 ```
+#####Output files from phase_samtools_gatk.sh
+* **outbase.phase_samtools.phase_gatk.fasta**  
+  * [Correct phased consensus sequence]  
+* **outbase.phase_samtools.phase_gatk.NOT.fasta**  
+  * [Chimeric phased consensus sequence (with numts/nupts)]  
+* **outbase.merge.all.sort.bam***  
+  * [Filtered BAM file]  
+* **outbase.phase.out**  
+  * [Phase output file from samtools]  
+* **outbase.phase.chimera.bam**  
+  * [Output BAM file from samtools]  
+* **outbase.samtools_gatk.vcf***  
+  * [Vcf file created from GATK]  
+* **outbase.samtools_gatk.phase.vcf***  
+  * [Phased vcf file from GATK]  
+
