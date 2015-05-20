@@ -1,7 +1,7 @@
-While in the _odintifier_ directory go inside **examples/** .
+While in the _odintifier_ directory go inside **example/** .
 
 ```
-cd examples
+cd example
 ```
 
 #####Running phase_gatk.sh
