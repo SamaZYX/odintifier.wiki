@@ -63,3 +63,9 @@ To run it:
 * **outbase.samtools_gatk.phase.vcf***  
   * [Phased vcf file from GATK]  
 
+
+***
+
+####Example/tutorial
+
+If you want to test the scripts with an example dataset, click [here](https://github.com/SamaZYX/odintifier/wiki/Examples).
